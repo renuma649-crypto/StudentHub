@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>StudentHub Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>StudentHub</h1>
+        <p>Student Management Dashboard</p>
+        <div class="form-box">
+            <h2>Welcome!</h2>
+            <p>Manage Your Student Records</p>
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="email" id="studentEmail" placeholder="Student Email">
+            <input type="text" id="studentCourse" placeholder="Course">
+            <button type="button" onclick="addStudent()">Add Student</button>
+            <button type="button" onclick="logout()">Logout</button>
+            <div class="form-box">
+                <h2>Student List</h2>
+                <table>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Edit</th>
+                        <th>Delete</th>
+                    </tr>
+                    <tbody id="studentList"></tbody>
+                </table>
+            </div>    
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>                            
